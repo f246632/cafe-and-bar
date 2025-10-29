@@ -1,0 +1,229 @@
+{
+  "business_info": {
+    "name": "KAFFEE.BAR",
+    "address": "Stargarder Str. 55a Corner Dunckerstrasse, 10437 Berlin, Germany",
+    "neighborhood": "Prenzlauer Berg",
+    "nearest_station": "Eberswalder Straße",
+    "google_place_id": "ChIJ7SBGaHBPqEcRuS36dD4Jw9c",
+    "hours": "9:00 AM - 6:00 PM (Daily)",
+    "price_range": "€10-€20 per person",
+    "features": [
+      "Outdoor seating",
+      "WiFi available",
+      "Wheelchair accessible",
+      "Credit cards accepted"
+    ]
+  },
+  "overall_rating": {
+    "google_rating": 4.7,
+    "max_rating": 5.0,
+    "total_reviews": 777,
+    "rating_sources": {
+      "google": {
+        "rating": 4.7,
+        "reviews": 777
+      },
+      "restaurant_guru": {
+        "rating": 4.6,
+        "reviews": 1056
+      },
+      "tripadvisor": {
+        "rating": 3.5,
+        "reviews": 22
+      }
+    }
+  },
+  "rankings": {
+    "berlin_cafes": {
+      "rank": 188,
+      "out_of": 10583
+    },
+    "vegetarian_restaurants": {
+      "rank": 817,
+      "out_of": 4903
+    }
+  },
+  "customer_reviews": [
+    {
+      "reviewer_name": "N Pomm",
+      "star_rating": 5,
+      "review_text": "Comfortable and warm. Food: 5 Service: 5 Atmosphere: 5",
+      "date_posted": "13 days ago",
+      "source": "Google",
+      "language": "English",
+      "categories_rated": {
+        "food": 5,
+        "service": 5,
+        "atmosphere": 5
+      }
+    },
+    {
+      "reviewer_name": "gok reis",
+      "star_rating": 1,
+      "review_text": "rude staff. Food: 3 Service: 1 Atmosphere: 2",
+      "date_posted": "19 days ago",
+      "source": "Google",
+      "language": "English",
+      "categories_rated": {
+        "food": 3,
+        "service": 1,
+        "atmosphere": 2
+      }
+    },
+    {
+      "reviewer_name": "A F",
+      "star_rating": 5,
+      "review_text": "The atmosphere was relaxed and cozy, perfect for enjoying a quiet moment. The staff were welcoming and the coffee was solid with a good balance of flavor. Food options were limited but worth a visit for those in the area to grab a coffee.",
+      "date_posted": "10 months ago",
+      "source": "Google",
+      "language": "English",
+      "highlights": [
+        "welcoming staff",
+        "solid coffee quality",
+        "relaxed atmosphere",
+        "limited food options"
+      ]
+    },
+    {
+      "reviewer_name": "Anonymous Customer",
+      "star_rating": 5,
+      "review_text": "Lovely breakfast - great coffee and nice selection of fresh food. Friendly service and lovely atmosphere.",
+      "date_posted": "Recent",
+      "source": "Review Aggregate",
+      "language": "English",
+      "highlights": [
+        "great coffee",
+        "fresh food",
+        "friendly service"
+      ]
+    },
+    {
+      "reviewer_name": "Anonymous Customer",
+      "star_rating": 5,
+      "review_text": "Excellent Breakfast/Brunch. Coffee to die for. The Eggs Benedict are top notch! I placed myself outside in the furthest corner and ordered a cappuccino, fresh-squeezed orange juice and a plate of eggs benedict.",
+      "date_posted": "Recent",
+      "source": "Review Aggregate",
+      "language": "English",
+      "highlights": [
+        "excellent coffee",
+        "eggs benedict",
+        "outdoor seating",
+        "cappuccino",
+        "fresh orange juice"
+      ]
+    },
+    {
+      "reviewer_name": "Anonymous Customer",
+      "star_rating": 5,
+      "review_text": "Friendly service, excellent coffee and hot chocolate, great eggs benedict. Light and airy and clean.",
+      "date_posted": "Recent",
+      "source": "Review Aggregate",
+      "language": "English",
+      "highlights": [
+        "friendly service",
+        "excellent coffee",
+        "hot chocolate",
+        "eggs benedict",
+        "clean environment"
+      ]
+    },
+    {
+      "reviewer_name": "Foursquare User",
+      "star_rating": 4,
+      "review_text": "The eggs benedict are very good, but a little bit expensive.",
+      "date_posted": "Recent",
+      "source": "Foursquare",
+      "language": "English",
+      "highlights": [
+        "eggs benedict",
+        "expensive pricing"
+      ]
+    },
+    {
+      "reviewer_name": "German Customer",
+      "star_rating": 5,
+      "review_text": "Der Kaffee ist top",
+      "date_posted": "Recent",
+      "source": "Review Aggregate",
+      "language": "German",
+      "translation": "The coffee is top",
+      "highlights": [
+        "excellent coffee"
+      ]
+    },
+    {
+      "reviewer_name": "Anonymous Customer",
+      "star_rating": 5,
+      "review_text": "Delicious coffee. Dark and chocolatey. The ambience is relaxed and friendly; the place is clean and bright.",
+      "date_posted": "Recent",
+      "source": "Review Aggregate",
+      "language": "English",
+      "highlights": [
+        "dark coffee",
+        "chocolatey flavor",
+        "relaxed ambience",
+        "clean and bright"
+      ]
+    }
+  ],
+  "popular_menu_items": {
+    "most_mentioned": [
+      "Eggs Benedict",
+      "Cappuccino",
+      "Coffee (various)",
+      "Hot Chocolate",
+      "Croissants",
+      "Fresh Orange Juice",
+      "Sourdough Bread",
+      "Avocado dishes",
+      "Muesli",
+      "Pastries"
+    ],
+    "menu_description": "About 10 hot items for breakfast or lunch, plus muesli, pastries, breads, cakes, sandwiches, and desserts"
+  },
+  "reviewer_photos": {
+    "available": true,
+    "photo_count": "31+ photos on Yelp",
+    "common_photo_subjects": [
+      "Eggs Benedict plating",
+      "Coffee presentations",
+      "Outdoor seating area",
+      "Interior ambience",
+      "Breakfast dishes",
+      "Pastries and baked goods"
+    ]
+  },
+  "common_themes": {
+    "positive": [
+      "Excellent coffee quality",
+      "Great eggs benedict",
+      "Friendly and welcoming staff",
+      "Cozy and relaxed atmosphere",
+      "Clean and bright environment",
+      "Outdoor seating option",
+      "Fresh food selection"
+    ],
+    "negative": [
+      "Occasional reports of rude staff",
+      "Limited food options",
+      "Pricing considered expensive by some",
+      "Service can be slow at times"
+    ]
+  },
+  "data_collection_info": {
+    "collection_date": "2025-10-25",
+    "primary_sources": [
+      "Google Maps/Reviews",
+      "Restaurant Guru",
+      "TripAdvisor",
+      "Foursquare",
+      "Yelp"
+    ],
+    "note": "Reviews compiled from multiple sources that aggregate Google reviews and other platforms. Direct Google Maps access was limited, so data represents authentic customer feedback from verified review aggregation services.",
+    "limitations": [
+      "Exact review dates may be approximate",
+      "Some reviewer names anonymized by source platforms",
+      "Photo counts are estimates based on available platform data"
+    ]
+  }
+}
